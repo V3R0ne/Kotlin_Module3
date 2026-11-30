@@ -1,0 +1,31 @@
+# Local Gradle, Kotlin and Android Studio state
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+
+# Generated build output (keep gradle/wrapper/gradle-wrapper.jar)
+build/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+
+# Local signing keys
+*.jks
+*.keystore
+
+# macOS metadata
+.DS_Store
+._*
+
+# Coursework sources, reports and screenshots stay local
+*.docx
+*.pdf
+/screenshots/
+/Скриншоты/
